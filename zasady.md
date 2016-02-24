@@ -16,7 +16,9 @@
 
 * **Egzamin**
 
-  Punkty z pisemnego egzaminu stanowią 50% punktów możliwych do zdobycia podczas zajęć. Zakres egzaminu obejmuje znajomość składni i semantyki języka C++ (w zakresie omawianym na zajęciach) i podstawowych algorytmów (w zakresie omawianym na zajęciach).
+  Za egzamin można zdobyć 50% punktów z zajęć. 
+
+  Zakres egzaminu obejmuje znajomość składni i semantyki języka C++ (w zakresie omawianym na zajęciach) i podstawowych algorytmów (w zakresie omawianym na zajęciach).
 
 ## Progi
 
