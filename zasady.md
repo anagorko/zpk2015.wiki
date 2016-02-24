@@ -6,13 +6,13 @@
 
   Za zadania domowe można zdobyć 20% punktów z zajęć. 
 
-  Zadania domowe zadawane należy zrobić przed następnymi zajęciami i umieścić w repozytorium najpóźniej we wtorek o 23:59 (o ile nie zostało powiedziane inaczej). Za prace oddane po terminie stawiam połowę punktów. Decyduje godzina umieszczenia rozwiązań w repozytorium. 
+  Zadania domowe zadawane są w (prawie) każdą środę i należy je zrobić przed następnymi zajęciami, umieszczając w repozytorium najpóźniej we wtorek o godzinie 23:59 (o ile nie zostało powiedziane inaczej). Za prace oddane po terminie stawiam połowę punktów. Decyduje godzina umieszczenia rozwiązań w repozytorium. 
 
 * **Projekt**
 
   Za projekt można zdobyć 30% punktów z zajęć.
   
-  Projekt polega na napisaniu aplikacji, z dostępnej listy tematów (akceptuję też sensowne pomysły własne). Projekty będą Państwo pisać w maju, po przerobieniu materiału - indywidualnie bądź w parach. Projekty pisane w parach mają podwyższony poziom trudności. Przykładowo, projektem indywidualnym może być implementacja symulatora zachowania [mrówki Langtona](https://youtu.be/nF7AGa7CV8s); projektem zespołowym może być implementacja gry [Curve Fever|https://youtu.be/QK_l25oDpzM].
+  Projekt polega na napisaniu aplikacji, z dostępnej listy tematów (akceptuję też sensowne pomysły własne). Tematy wybiorą Państwo w maju, po przerobieniu materiału - indywidualnie bądź w parach. Projekty pisane w parach mają podwyższony poziom trudności. Termin oddania zapada w dniu egzaminu. Zaliczenie projektu na podstawie rozmowy i prezentacji, na które będziemy umawiać się indywidualnie podczas egzaminu.
 
 * **Egzamin**
 
