@@ -6,9 +6,9 @@
 
 - Proszę zapisać się na [[kurs wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]].
 
-- (w domu - w pracowni program jest zainstalowany) Zainstaluj Code::Blocks zgodnie z instrukcją z [[pierwszej lekcji|http://main2.edu.pl/main2/courses/show/6/4/]] kursu wstępu do programowania.
+- (**w domu** - w pracowni program jest zainstalowany) Zainstaluj Code::Blocks zgodnie z instrukcją z [[pierwszej lekcji|http://main2.edu.pl/main2/courses/show/6/4/]] kursu wstępu do programowania.
 
-- (**opcjonalnie**) Za pomocą [[klienta GitHub|https://windows.github.com]] sklonuj [[nasze repozytorium|https://github.com/anagorko/zpk2015]]. W utworzonej kopii repozytorium (domyślnie Dokumenty/GitHub/zpk2015) utwórz katalog "home/\<Twój nick\>/z1" (z1 jak zajęcia nr 1; będziemy tworzyli kolejne katalogi na kolejnych zajęciach).
+- (**opcjonalnie**) Za pomocą [[klienta GitHub|https://windows.github.com]] (wymaga instalacji) sklonuj [[nasze repozytorium|https://github.com/anagorko/zpk2015]]. W utworzonej kopii repozytorium (domyślnie Dokumenty/GitHub/zpk2015) utwórz katalog "home/\<Twój nick\>/z1" (z1 jak zajęcia nr 1; będziemy tworzyli kolejne katalogi na kolejnych zajęciach).
 
 - Uruchom Code::Blocks, utwórz program
 
