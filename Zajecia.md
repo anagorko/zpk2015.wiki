@@ -10,7 +10,7 @@
 
 - Omówienie zadań domowych. Pełne rozwiązanie zadania [[początek|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/poc/]] i schematy blokowe pozostałych zadań.
 
-### Zadania domowe. Termin: 29 lutego 2015, godz 23:59.
+### Zadania domowe. Termin: 29 lutego 2016, godz 23:59.
 
 * Przerób lekcje "Pierwszy program w C++", "Wczytywanie, wypisywanie, zmienne", "Instrukcja warunkowa if", "Instrukcja przypisania i typ znakowy char", "Pętla while" z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]]. 
 
