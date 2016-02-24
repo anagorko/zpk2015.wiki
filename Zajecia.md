@@ -12,6 +12,8 @@
 
 ### Zadania domowe. Termin: 29 lutego 2016, godz 23:59.
 
+* Proszę o wypełnienie [[anonimowej ankiety|http://goo.gl/forms/VvCvigVFHA]].
+
 * Przerób lekcje "Pierwszy program w C++", "Wczytywanie, wypisywanie, zmienne", "Instrukcja warunkowa if", "Instrukcja przypisania i typ znakowy char", "Pętla while" z kursu [[wstępu do programowania|http://main2.edu.pl/main2/courses/show/6/]]. 
 
 * Rozwiąż zadania z kursu. Zadania z gwiazdką nie są w tej pracy domowej obowiązkowe. Wynikiem powinny pliki: 
