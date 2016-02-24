@@ -20,6 +20,10 @@
 
   Zakres egzaminu obejmuje znajomość składni i semantyki języka C++ (w zakresie omawianym na zajęciach) i podstawowych algorytmów (w zakresie omawianym na zajęciach).
 
+* **Obecność**
+
+  Nieobecności należy usprawiedliwić. Osoby nie chodzące na zajęcia będą nieklasyfikowane.
+
 ## Progi
 
 Ocena **bdb** od 80%, **db** od 70%, **dst** od 60%.
