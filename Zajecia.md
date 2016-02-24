@@ -8,7 +8,7 @@
 
 - [[Konfiguracja kont i oprogramowania|Konfiguracja]]. **Uwaga**: do wykonania zadań domowych z pierwszych dwóch zajęć wystarczą konta w serwisach GitHub i MAIN2 oraz [kompilator online](http://cpp.sh).
 
-- Omówienie zadań domowych. Pełne rozwiązanie zadania [[początek|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/poc/]] i schematy blokowe pozostałych zadań.
+- Omówienie zadań domowych. Pełne rozwiązanie zadania [[początek|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/poc/]] (z pokazaniem sposobu wysłania do oceny) i schematy blokowe zadań wymagających użycia pętli.
 
 ### Zadania domowe. Termin: 29 lutego 2016, godz 23:59.
 
