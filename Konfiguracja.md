@@ -1,6 +1,6 @@
 ## Konfiguracja
 
-- Proszę założyć konto w serwisie [[GitHub|https://github.com]] i zgłosić nick prowadzącemu - preferowana forma podobna do mojego nick'a (`anagorko`). Po zgłoszeniu nadaję Państwu uprawnienia do modyfikacji repozytorium. 
+- Proszę założyć konto w serwisie [[GitHub|https://github.com]] i zgłosić mi nick - preferowana forma podobna do mojej (`anagorko`). Po zgłoszeniu nadaję Państwu uprawnienia do modyfikacji repozytorium. 
 
 - Proszę załóżyć konto w serwisie [[MAIN2|http://main2.edu.pl/register/]].
 
