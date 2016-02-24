@@ -25,4 +25,4 @@
 
 ---------
 
-Jeżeli wszystko odbyło się pomyślnie [[na stronie repozytorium|https://github.com/anagorko/zpk2014/tree/master/home]] powinien pojawić się Twój plik. Jeżeli tak, jesteś gotów do [[pracy|Zajecia]].
+Jeżeli wszystko odbyło się pomyślnie [[na stronie repozytorium|https://github.com/anagorko/zpk2015/tree/master/home]] powinien pojawić się Twój plik. Jeżeli tak, jesteś gotów do [[pracy|Zajecia]].
