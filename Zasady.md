@@ -10,7 +10,7 @@
 
 * **Projekt**
 
-  Za projekt można zdobyć 30% punktów z zajęć.
+  Za [[projekt|Projekty]] można zdobyć 30% punktów z zajęć.
   
   Projekt polega na napisaniu aplikacji, z dostępnej listy tematów (akceptuję też sensowne pomysły własne). Tematy wybiorą Państwo w maju, po przerobieniu materiału - indywidualnie bądź w parach. Projekty pisane w parach mają podwyższony poziom trudności. Termin oddania zapada w dniu egzaminu. Zaliczenie projektu na podstawie rozmowy i prezentacji, na które będziemy umawiać się indywidualnie podczas egzaminu.
 
