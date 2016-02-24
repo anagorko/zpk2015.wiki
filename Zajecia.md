@@ -6,7 +6,7 @@
 
 - [[Zasady zaliczenia|Zasady]].
 
-- [[Konfiguracja kont i oprogramowania|Konfiguracja]].
+- [[Konfiguracja kont i oprogramowania|Konfiguracja]]. **Uwaga**: do wykonania zadań domowych z pierwszych dwóch lekcji wystarczą konta w serwisach GitHub i MAIN2 oraz [kompilator online](http://cpp.sh).
 
 - Omówienie zadań domowych. Pełne rozwiązanie zadania [[początek|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/poc/]] i schematy blokowe pozostałych zadań.
 
