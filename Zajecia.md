@@ -6,8 +6,8 @@
 
 - Omówienie zadań z "gwiazdką" z pracy domowej:
     * [[Stół*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/sto/]] (zaokrąglanie w dół, zaokrąglanie w górę)
-    * [[Wielkanoc*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/wie/]] [[metoda Meeusa|https://pl.wikipedia.org/wiki/Wielkanoc#Metoda_Meeusa.2FJonesa.2FButchera]]
-    * [[Czy się zatrzyma?*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/czy/]] [[fasada BUW|http://main2.edu.pl/static/image07.jpg]]
+    * [[Wielkanoc*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/wie/]] -- [[metoda Meeusa|https://pl.wikipedia.org/wiki/Wielkanoc#Metoda_Meeusa.2FJonesa.2FButchera]]
+    * [[Czy się zatrzyma?*|http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/czy/]] -- [[fasada BUW|http://main2.edu.pl/static/image07.jpg]]
 
 - Omówienie algorytmów do zadań z drugiej pracy domowej.
 
