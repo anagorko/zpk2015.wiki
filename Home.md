@@ -1,6 +1,8 @@
 ## Zaawansowane Programowanie Komputerowe 2015-16
 
-[[Zasady zaliczenia|zasady]]
+- [[Zasady zaliczenia|zasady]]
+
+- [[Organizacja repozytorium]]
 
 ### Zajęcia
 
