@@ -5,14 +5,14 @@
 ```c++
 int main(int argc, char ** argv)
 {
-    Square s1(Point(), 20.0);
+    Square s1(Point(0.0, 0.0), 20.0);
     s1.translate(-10.0, -10.0);
  
-    Square s2(Point(), 20.0);
+    Square s2(Point(0.0, 0.0), 20.0);
     s2.translate(-10.0, -10.0);
     s2.scale(2.0);
 
-    Point p1(0, 0);
+    Point p1(0.0, 0.0);
     p1.translate(50.0, 0);
 
     Display d;
