@@ -2,6 +2,38 @@
 
 ### <a name="z4"></a> Czwarte zajęcia, 23 marca 2016
 
+```c++
+int main(int argc, char ** argv)
+{
+    Square s1(Point(), 20.0);
+    s1.translate(-10.0, -10.0);
+ 
+    Square s2(Point(), 20.0);
+    s2.translate(-10.0, -10.0);
+    s2.scale(2.0);
+
+    Point p1(0, 0);
+    p1.translate(50.0, 0);
+
+    Display d;
+    d.init();
+
+    while (true) {
+        d.clear();
+        s1.draw(d);
+        s2.draw(d);
+        p1.draw(d);
+        d.show();
+
+        usleep(10000);  
+
+        s1.rotate(0.02);
+        s2.rotate(-0.02);
+        p1.rotate(0.02);
+    }
+}
+```
+
 - [[Abstrakcyjne Klasy Bazowe|abc]]
 
 - [[Dziedziczenie i polimorfizm|polimorfizm]]
