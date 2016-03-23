@@ -1,6 +1,18 @@
 ## Zajęcia
 
-### <a name="z3"></a> Trzecie zajęcia, 2 marca 2016
+### <a name="z4"></a> Czwarte zajęcia, 23 marca 2016
+
+- [[Abstrakcyjne Klasy Bazowe|abc]]
+
+- [[Dziedziczenie i polimorfizm|polimorfizm]]
+
+- Sterta i stos, zasięg zmiennych i żywot zmiennej lokalnej
+
+#### Zadanie domowe. Termin: 30 marca 2016
+
+Stwórz klasy Circle i Line implementujące interfejs Figure.
+
+### <a name="z3"></a> Trzecie zajęcia, 9 marca 2016
 
 - Klasy - prezentacja
 
