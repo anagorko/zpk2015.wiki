@@ -99,6 +99,23 @@ public:
 
 int main()
 {
+    Expression *two = new Constant(2);
+    Expression *three = new Constant(3);
+    Expression *five = new Plus(two, three);
+    
+    cout << five << " = " << five -> evaluate() << endl;
+    
+    delete five;
+    
+    return 0;   
+}
+```
+
+Krótsza wersja.
+
+```c++
+int main()
+{
     Expression *five = new Plus(new Constant(2), new Constant(3));
     
     cout << five << " = " << five -> evaluate() << endl;
