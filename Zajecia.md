@@ -181,7 +181,7 @@ int main()
 }
 ```
 
-#### Zadanie domowe. Termin: 5 kwietnia 2016, 23:59
+#### Zadanie domowe. Termin: 12 kwietnia 2016, 23:59
 
 Napisz implementację klasy Stack w poniższym kodzie, zgodnie ze specyfikacją podaną na zajęciach.
 
