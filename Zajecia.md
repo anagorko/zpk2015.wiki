@@ -1,5 +1,188 @@
 ## Zajęcia
 
+### <a name="z5"></a> Piąte zajęcia, 30 marca 2016
+
+* dynamiczna alokacja pamięci, operatory new i delete, sterta i stos
+
+* polimorfizm
+
+```c++
+#include<iostream>
+using namespace std;
+
+const bool debug = false;
+
+class Expression
+{
+    virtual ostream& output(ostream&) = 0;
+    
+public:
+    virtual float evaluate() = 0;
+    
+    virtual ~Expression() = 0;
+    
+    friend ostream& operator<<(ostream&, Expression*);
+};
+
+Expression::~Expression() {}
+
+ostream& operator<<(ostream &os, Expression *e)
+{
+    return e -> output(os);
+}
+
+class Constant : public Expression
+{
+    float v;
+
+    virtual ostream& output(ostream& os) {
+        return os << v;
+    }
+    
+public:
+    Constant(float _v) : v(_v) {
+        if (debug) { cout << "Constant(" << _v << ")" << endl; }
+    }
+
+    ~Constant() {
+        if (debug) { cout << "~Constant()" << endl; }
+    }
+    
+    virtual float evaluate() { return v; }    
+};
+
+class Plus : public Expression
+{
+    Expression *l, *r;
+
+    virtual ostream& output(ostream& os) {
+        return os << "(" << l << " + " << r << ")";
+    }
+    
+public:
+    Plus(Expression *_l, Expression *_r) : l(_l), r(_r) {
+        if (debug) { cout << "Plus(" << _l << "," << _r << ")" << endl; }
+    }
+    
+    ~Plus() {
+        if (debug) { cout << "~Plus()" << endl; }
+
+        delete l;
+        delete r;
+    }
+    
+    virtual float evaluate() { return l -> evaluate() + r -> evaluate(); }
+};
+
+class Mult : public Expression
+{
+    Expression *l, *r;
+
+    virtual ostream& output(ostream& os) {
+        return os << "(" << l << " * " << r << ")";
+    }
+
+public:
+    Mult(Expression *_l, Expression *_r) : l(_l), r(_r) {
+        if (debug) { cout << "Mult(" << _l << "," << _r << ")" << endl; }
+    }
+    
+    ~Mult() {
+        if (debug) { cout << "~Mult()" << endl; }
+
+        delete l;
+        delete r;
+    }
+    
+    virtual float evaluate() { return l -> evaluate() * r -> evaluate(); }
+};
+
+int main()
+{
+    Expression *five = new Plus(new Constant(2), new Constant(3));
+    
+    cout << five << " = " << five -> evaluate() << endl;
+    
+    delete five;
+    
+    return 0;   
+}
+```
+
+#### Zadanie domowe. Termin: 6 kwietnia 2016, 23:59
+
+Napisz implementację klasy Stack w poniższym kodzie, zgodnie ze specyfikacją podaną na zajęciach.
+
+Wymagania:
+
+1. Program powinien poprawnie obliczać wartości wyrażeń zapisanych w odwrotnej notacji polskiej (dopuszczalne operatory to + i *)
+
+1. Program powinien prawidłowo reagować na błędnie sformatowane dane wejściowe, np. podając odpowiedni komunikat o błędzie dla wejścia "2 + ="
+
+```c++
+#include<iostream>
+using namespace std;
+
+class Stack
+{
+    struct Element
+    {
+        Element* prev;
+        float value;
+    };
+
+    Element* t;
+    
+public:
+    Stack();
+    ~Stack();
+    
+    float pop();
+    float top();
+    
+    bool empty();
+    void push(float);
+};
+
+int main()
+{
+    Stack s;
+    
+    while (!cin.eof()) {
+        string token;
+        cin >> token;
+        
+        if (token == "+") {
+            float l, r;
+            
+            r = s.pop();
+            l = s.pop();
+            
+            s.push(l + r);
+        } else if (token == "*") {
+            float l, r;
+            
+            r = s.pop();
+            l = s.pop();
+            
+            s.push(l * r);
+        } else if (token == "=") {
+            cout << s.top() << endl;
+        } else {
+            s.push(stof(token));
+        }
+    }
+}
+```
+
+Test przykładowy: po wpisaniu z konsoli
+
+> 2 3 + 4 * =
+
+program powinien wypisać
+
+> 20
+
 ### <a name="z4"></a> Czwarte zajęcia, 23 marca 2016
 
 ```c++
