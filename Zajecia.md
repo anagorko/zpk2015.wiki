@@ -109,6 +109,61 @@ int main()
 }
 ```
 
+"Kalkulator" działający w notacji polskiej (nie odwrotnej notacji polskiej):
+
+```c++
+Expression* read_expression()
+{
+    string token;
+    cin >> token;
+
+    if (token == "+") {
+        Expression *l, *r;
+        
+        l = read_expression();
+        r = read_expression();
+        
+        return new Plus(l, r);
+    } else if (token == "*") {
+        Expression *l, *r;
+        
+        l = read_expression();
+        r = read_expression();
+
+        return new Mult(l, r);
+    } else {
+        return new Constant(stoi(token));
+    }
+}
+
+int main()
+{
+    Expression *e = read_expression();
+
+    cout << e << " = " << e -> evaluate() << endl;
+    
+    delete e;
+    
+    return 0;   
+}
+```
+
+Wskaż błąd w poniższym programie.
+
+```c++
+int main()
+{    
+    Expression *two = new Constant(2);
+    Expression *four = new Plus(two, two);
+    
+    cout << four << " = " << four -> evaluate() << endl;
+    
+    delete four;
+    
+    return 0;   
+}
+```
+
 #### Zadanie domowe. Termin: 5 kwietnia 2016, 23:59
 
 Napisz implementację klasy Stack w poniższym kodzie, zgodnie ze specyfikacją podaną na zajęciach.
