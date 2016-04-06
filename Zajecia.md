@@ -9,8 +9,58 @@
 * Modyfikator const
 * operator+=
 
+Materiały do zajęć na slajdach, dodatkowo warto poczytać
+
+* [C++ Operator Overloading Guidelines](http://courses.cms.caltech.edu/cs11/material/cpp/donnie/cpp-ops.html)
+* [Initialization Lists in C++](http://www.cprogramming.com/tutorial/initialization-lists-c++.html)
+* [The Rule of Three](http://stackoverflow.com/questions/4172722/what-is-the-rule-of-three)
+* [What's the difference between assignment operator and copy constructor?](http://stackoverflow.com/questions/11706040/whats-the-difference-between-assignment-operator-and-copy-constructor)
+* [Return value optimization](https://en.wikipedia.org/wiki/Return_value_optimization)
+
 ### Zadanie domowe, termin: 12 kwietnia 2016, 23:59
 
+Zaimplementuj metody poniższej klasy
+
+```c++
+class Polynomial
+{
+    vector<double> a;
+    
+    double findRoot(double, double);
+    
+public:
+    Polynomial();
+
+    double getA(int) const;
+    void setA(int, double);
+    
+    int deg() const;
+    
+    Polynomial& operator+=(const Polynomial &q);
+    const Polynomial operator+(const Polynomial &q) const;
+
+    Polynomial& operator*=(const Polynomial &q);
+    const Polynomial operator*(const Polynomial &q) const;
+
+    Polynomial& operator-=(const Polynomial &q);
+    const Polynomial operator-(const Polynomial &q) const;
+
+    bool operator==(const Polynomial &q) const;
+    bool operator!=(const Polynomial &q) const;
+
+    double v(double x) const;
+    
+    friend ostream& operator<<(ostream&, const Polynomial&);
+        
+    const Polynomial differential() const;
+    
+    vector<double> rationalRoots() const;
+    vector<double> realRoots() const;
+};
+
+void div(const Polynomial &W, const Polynomial &P, Polynomial &Q, Polynomial &R);
+const Polynomial gcd(const Polynomial &, const Polynomial &);
+```
 
 ### <a name="z5"></a> Piąte zajęcia, 30 marca 2016
 
