@@ -6,6 +6,7 @@
 
 ### Zajęcia
 
+1. [[6 kwietnia 2016|zajecia#z6]]
 1. [[30 marca 2016|zajecia#z5]]
 1. [[23 marca 2016|zajecia#z4]]
 1. [[9 marca 2016|zajecia#z3]]
