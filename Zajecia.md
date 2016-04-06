@@ -1,5 +1,17 @@
 ## Zajęcia
 
+### <a name="z6"></a> Szóste zajęcia, 6 kwietnia 2016
+
+* Jeszcze o stosie - zadanie domowe z zeszłego tygodnia
+* Klasa `vector<>`
+* operator+
+* Kopiowanie obiektów, przekazywanie referencji
+* Modyfikator const
+* operator+=
+
+### Zadanie domowe, termin: 12 kwietnia 2016, 23:59
+
+
 ### <a name="z5"></a> Piąte zajęcia, 30 marca 2016
 
 * dynamiczna alokacja pamięci, operatory new i delete, sterta i stos
