@@ -17,7 +17,7 @@ Materiały do zajęć na slajdach, dodatkowo warto poczytać
 * [What's the difference between assignment operator and copy constructor?](http://stackoverflow.com/questions/11706040/whats-the-difference-between-assignment-operator-and-copy-constructor)
 * [Return value optimization](https://en.wikipedia.org/wiki/Return_value_optimization)
 
-### Zadanie domowe, termin: 12 kwietnia 2016, 23:59
+### Zadanie domowe, termin: 19 kwietnia 2016, 23:59
 
 Zaimplementuj metody poniższej klasy
 
@@ -243,7 +243,7 @@ int main()
 }
 ```
 
-#### Zadanie domowe. Termin: 12 kwietnia 2016, 23:59
+#### Zadanie domowe. Termin: 19 kwietnia 2016, 23:59
 
 Napisz implementację klasy Stack w poniższym kodzie, zgodnie ze specyfikacją podaną na zajęciach.
 
