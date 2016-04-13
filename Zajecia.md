@@ -2,12 +2,13 @@
 
 ### <a name="z6"></a> Szóste zajęcia, 13 kwietnia 2016
 
-* Jeszcze o stosie - zadanie domowe z zeszłego tygodnia
-* Klasa `vector<>`
-* operator+
-* Kopiowanie obiektów, przekazywanie referencji
+* Uzupełnienie: implementacja stosu (ćwiczenie z alokacji pamięci i wskaźników)
+* Klasa vector<>
+    * v.push_back(), v.size(), v[], v.pop(), v.empty(), v.clear(), v.resize( , )
+* Operatory: operator+, operator==
+* Kopiowanie obiektów; konstruktor kopiujący, operator podstawienia; przekazywanie referencji
 * Modyfikator const
-* operator+=
+* Operatory +=, -=, *= etc.
 
 Materiały do zajęć na slajdach, dodatkowo warto poczytać
 
