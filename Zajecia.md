@@ -4,7 +4,7 @@
 
 * Uzupełnienie: implementacja stosu (ćwiczenie z alokacji pamięci i wskaźników)
 * Klasa vector<>
-    * v.push_back(), v.size(), v[], v.pop(), v.empty(), v.clear(), v.resize( , )
+    * v.push_back(), v.size(), v[], v.pop_back(), v.empty(), v.clear(), v.resize( , )
 * Operatory: operator+, operator==
 * Kopiowanie obiektów; konstruktor kopiujący, operator podstawienia; przekazywanie referencji
 * Modyfikator const
