@@ -1,6 +1,6 @@
 ## Zajęcia
 
-### <a name="z6"></a> Szóste zajęcia, 6 kwietnia 2016
+### <a name="z6"></a> Szóste zajęcia, 13 kwietnia 2016
 
 * Jeszcze o stosie - zadanie domowe z zeszłego tygodnia
 * Klasa `vector<>`
