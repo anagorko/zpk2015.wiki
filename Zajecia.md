@@ -49,6 +49,8 @@
 * Zapisywanie do pliku
 
 ```c++
+    vector<Person> bk;
+
     void write(string bookname) {
         ofstream bookfile;
         
