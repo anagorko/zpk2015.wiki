@@ -82,6 +82,143 @@ int main(int argc, char* argv[])
     }
 ```
 
+#### Przykładowa sesja z programem
+
+> $ g++ --std=c++11 addressbook.cpp -o abook
+
+> $ ./abook ex
+
+```
+Simple Address Book 1.0
+
+Opening a new address book 'ex'.
+
+Contents:
+```
+
+> $ ./abook ex add
+
+```
+Simple Address Book 1.0
+
+Opening a new address book 'ex'.
+
+Enter contact information: 
+Name: Andrzej
+Surname: Nagórko
+Email: -
+Phone: -
+```
+
+> $ ./abook ex add
+
+```
+Simple Address Book 1.0
+
+Read 1 book entries.
+
+Enter contact information: 
+Name: Monika
+Surname: Nagórko
+Email: -
+Phone: -
+```
+
+> $ ./abook ex add
+
+```
+Simple Address Book 1.0
+
+Read 2 book entries.
+
+Enter contact information: 
+Name: Franciszek 
+Surname: Nagórko
+Email: -
+Phone: -
+```
+
+> $ ./abook ex
+
+```
+Simple Address Book 1.0
+
+Read 3 book entries.
+
+Contents:
+
+1 Andrzej Nagórko - -
+2 Monika Nagórko - -
+3 Franciszek Nagórko - -
+```
+
+> $ ./abook ex sort name
+
+```
+Simple Address Book 1.0
+
+Read 3 book entries.
+
+Contents:
+
+1 Andrzej Nagórko - -
+3 Franciszek Nagórko - -
+2 Monika Nagórko - -
+```
+
+> $ ./abook ex modify 1
+
+```
+Simple Address Book 1.0
+
+Read 3 book entries.
+
+Found address book entry: 1 Andrzej Nagórko - -
+
+Enter updated contact information: 
+Name: Andrzej
+Surname: Nagórko
+Email: amn@...
+Phone: -
+```
+
+> $ ./abook ex
+
+```
+Simple Address Book 1.0
+
+Read 3 book entries.
+
+Contents:
+
+1 Andrzej Nagórko amn@... -
+2 Monika Nagórko - -
+3 Franciszek Nagórko - -
+```
+
+> $ ./abook ex delete 1
+
+```
+Simple Address Book 1.0
+
+Read 3 book entries.
+
+Removing address book entry: 1 Andrzej Nagórko amn@... -
+```
+
+> $ ./abook ex
+
+```
+Simple Address Book 1.0
+
+Read 2 book entries.
+
+Contents:
+
+2 Monika Nagórko - -
+3 Franciszek Nagórko - -
+```
+
 ### <a name="z6"></a> Szóste zajęcia, 13 kwietnia 2016
 
 * Uzupełnienie: implementacja stosu (ćwiczenie z alokacji pamięci i wskaźników)
