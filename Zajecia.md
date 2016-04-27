@@ -93,7 +93,8 @@ int main(int argc, char** argv)
 
 #### Praca domowa. Termin: 3 maja, 23:59
 
-* Zadanie [Iteracje - smok Heighwaya](http://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf)
+* Zadanie [Iteracje - smok Heighwaya](http://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf).
+  Dla ciekawych polecam [artykuł z Delty](http://www.deltami.edu.pl/temat/matematyka/zastosowania/2011/06/26/Uklady_iterowanych_przeksztalcen/).
 * Zadanie [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
 * Zadanie [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
 
