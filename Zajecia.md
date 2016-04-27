@@ -89,7 +89,7 @@ int main(int argc, char** argv)
 
 #### Wyszukiwanie binarne
 
-* Prezentacja podczas zajęć
+* Wyjaśnienie algorytmu podczas zajęć. Dodatkowo [do poczytania](http://main2.edu.pl/main2/courses/show/7/5/).
 
 #### Praca domowa. Termin: 3 maja, 23:59
 
