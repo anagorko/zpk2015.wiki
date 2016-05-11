@@ -14,7 +14,7 @@
   
     - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
-* Fraktal Mandelbrota, IFS
+* Fraktal Mandelbrota, IFS (Ł. Jabłoński)
 
     - [Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
     - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
