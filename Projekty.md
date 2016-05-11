@@ -36,7 +36,7 @@
 
     - j.w., ale bryły ze ścianami
 
-* Flashcard Application (K. Kowalczuk) (G. Bachurewicz, K. Rudzka) (K. Cieślukowska, A. Biłas)
+* Flashcard Application (K. Kowalczuk) (G. Bachurewicz, K. Rudzka) (K. Cieślukowska, A. Biłas) (A. Wilanowska)
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
