@@ -74,3 +74,5 @@
 
 * Tetris
     - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
+
+* Mario (D. Kondratiuk)
