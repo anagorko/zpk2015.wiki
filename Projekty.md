@@ -36,11 +36,11 @@
 
     - j.w., ale bryły ze ścianami
 
-* Flashcard Application (K. Kowalczuk)
+* Flashcard Application (K. Kowalczuk) (G. Bachurewicz) (K. Rudzka)
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
-* 2048 (A. Rabińska, K. Małek)
+* 2048 (A. Rabińska) (K. Małek)
 
     - [2048](https://gabrielecirulli.github.io/2048/)
 
