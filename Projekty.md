@@ -14,7 +14,7 @@
   
     - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
-* Fraktal Mandelbrota, IFS (Ł. Jabłoński)
+* Fraktal Mandelbrota, IFS (Ł. Jabłoński) (P. Graska)
 
     - [Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
     - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
@@ -28,7 +28,7 @@
  
     - [Przykład](https://www.google.pl/#q=sin(x)*cos(y))
 
-* Bryły w 3D
+* Bryły w 3D (O. Komada)
 
     - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
 
