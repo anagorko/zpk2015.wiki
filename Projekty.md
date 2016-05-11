@@ -6,7 +6,7 @@
     - [Symulator](http://www.bitstorm.org/gameoflife/)
     - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
 
-* Mrówka Langtona
+* Mrówka Langtona (M. Ożarek)
 
     - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
@@ -46,7 +46,7 @@
 
 * Flappy Bird
 
-* Snake (A. Erbel)
+* Snake (A. Erbel) (K. Kokoszka)
 
 * Uwaga zakręt (2)
     - [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
