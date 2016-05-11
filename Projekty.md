@@ -40,7 +40,7 @@
 
     - np. mnemosyne, super memo
 
-* 2048
+* 2048 (A. Rabińska)
 
     - [2048](https://gabrielecirulli.github.io/2048/)
 
