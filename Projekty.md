@@ -46,7 +46,7 @@
 
 * Flappy Bird
 
-* Snake
+* Snake (A. Erbel)
 
 * Uwaga zakręt (2)
     - [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
