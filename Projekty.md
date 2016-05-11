@@ -38,7 +38,7 @@
 
 * Flashcard Application (K. Kowalczuk)
 
-    - np. mnemosyne, super memo
+    - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
 * 2048 (A. Rabińska)
 
