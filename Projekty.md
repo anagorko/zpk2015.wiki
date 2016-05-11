@@ -36,7 +36,7 @@
 
     - j.w., ale bryły ze ścianami
 
-* Flashcard Application
+* Flashcard Application (K. Kowalczuk)
 
     - np. mnemosyne, super memo
 
