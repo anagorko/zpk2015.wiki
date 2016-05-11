@@ -20,7 +20,7 @@
     - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
     - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
 
-* Wykresy funkcji 2D
+* Wykresy funkcji 2D (W. Duszczyk) (P. Kramarski)
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
 
