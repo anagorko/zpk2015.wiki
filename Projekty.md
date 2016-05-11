@@ -1,3 +1,76 @@
 ## Tematy projektów
 
-Tematy projektów wybiorą Państwo w maju, wtedy pojawi się też ich lista. Dla niecierpliwych - przykład. Projektem indywidualnym może być implementacja symulatora zachowania [mrówki Langtona](https://youtu.be/nF7AGa7CV8s); projektem zespołowym może być implementacja gry [Curve Fever](https://youtu.be/QK_l25oDpzM). Lista tematów do wyboru będzie długa.
+* Game of Life (2)
+
+    - [Stephen Hawkings The Meaning of Life (John Conway's Game of Life segment)](https://www.youtube.com/watch?v=CgOcEZinQ2I)
+    - [Symulator](http://www.bitstorm.org/gameoflife/)
+    - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
+
+* Mrówka Langtona
+
+    - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
+
+* Symulator fizyki 2D
+  
+    - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
+
+* Fraktal Mandelbrota, IFS
+
+    - [Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
+    - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
+    - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
+
+* Wykresy funkcji 2D
+
+    - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
+
+* Wykresy funkcji 3D (2)
+ 
+    - [Przykład](https://www.google.pl/#q=sin(x)*cos(y))
+
+* Bryły w 3D
+
+    - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
+
+* Bryły w 3D z przesłanianiem (2)
+
+    - j.w., ale bryły ze ścianami
+
+* Flashcard Application
+
+    - np. mnemosyne, super memo
+
+* 2048
+
+    - [2048](https://gabrielecirulli.github.io/2048/)
+
+* Flappy Bird
+
+* Snake
+
+* Uwaga zakręt (2)
+    - [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
+
+* Lunar Lander
+    - [Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
+
+* Space Invaders 
+    - (flash)
+
+* Asteroids
+    - (flash)
+
+* Sokoban (2)
+    - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
+
+* Arkanoid (2)
+    - (flash)
+
+* Boulder Dash (2)
+    - [c64 longplay](https://www.youtube.com/watch?v=FiEVfa1OK_o)
+
+* Lazarus (2)   
+    - [Lazarus game](https://www.youtube.com/watch?v=XXHWNhzhGXc)
+
+* Tetris
+    - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
