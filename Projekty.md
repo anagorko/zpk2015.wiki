@@ -20,7 +20,7 @@
     - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
     - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
 
-* Wykresy funkcji 2D (W. Duszczyk) (P. Kramarski)
+* Wykresy funkcji 2D (W. Duszczyk) (P. Kramarski) (K. Orczykowska)
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
 
@@ -63,7 +63,7 @@
 * Sokoban (2)
     - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
 
-* Arkanoid (2) (K. Orczykowska)
+* Arkanoid (2) 
     - (flash)
 
 * Boulder Dash (2)
