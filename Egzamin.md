@@ -1,25 +1,17 @@
 # Zakres materiału na egzamin
 
-## Technikalia
+Literatura: J. Grębosz, Symfonia C++
 
-* Zmienne lokalne, przesłanianie, widoczność, żywot zmiennej na stosie
-* Wskaźniki, sterta i pamięć alokowana dynamicznie za pomocą operatorów new i delete
-* klasa vector
+## C++
 
-## Programowanie obiektowe
-
-* Co to jest klasa i co to jest obiekt
-* Co to są metody dostępowe i ustawiające i po co się je stosuje (enkapsulacja)
-* Konstruktory
-* Sekcja private:, sekcja public:
-* Operatory, "friend"
-* Konstruktor kopiujący, operator podstawienia
-* Przekazanie zmiennej przez wartość, przez referencję
-* Modyfikator const
-* Łańcuchowe wywoływanie operatorów
-* Dziedziczenie
-* Polimorfizm, "virtual"
-* Abstrakcyjne klasy bazowe
+1. Technika programowania obiektowego (rozdział 22)
+1. Klasy (rozdział 10, rozdział 11)
+1. Konstruktory i destruktory (rozdział 14)
+1. Operatory (większość rozdziału 18)
+1. Dziedziczenie (19.1 - 19.7, 19.11)
+1. Polimorfizm (20.1, 20.2, 20.8)
+1. Strumienie (21.1 - 21.4, 21.11)
+1. Wskaźniki (8.1-8.4, 8.10 (do 8.10.3), 8.13, 8.14, 8.18)
 
 ## Algorytmy i struktury danych
 
