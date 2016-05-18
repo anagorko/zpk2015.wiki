@@ -51,13 +51,13 @@
 * Uwaga zakręt (2)
     - [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
 
-* Lunar Lander (K. Prządka)
+* Lunar Lander 
     - [Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
 
 * Space Invaders 
     - (flash)
 
-* Asteroids
+* Asteroids (K. Prządka)
     - (flash)
 
 * Sokoban (2)
