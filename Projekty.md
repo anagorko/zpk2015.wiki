@@ -46,7 +46,7 @@
 
 * Flappy Bird
 
-* Snake (A. Erbel) (K. Kokoszka)
+* Snake (A. Erbel) (K. Kokoszka) (P. Osiejewska, I. Rębas)
 
 * Uwaga zakręt (2)
     - [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
@@ -76,3 +76,5 @@
     - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
 
 * Mario (D. Kondratiuk)
+
+* Kostka Rubika 3x3 (K. Stelmach)
