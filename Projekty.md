@@ -78,3 +78,5 @@
 * Mario (D. Kondratiuk)
 
 * Kostka Rubika 3x3 (K. Stelmach)
+
+* Graph war (Ł. Filipiuk, M. Naduk)
