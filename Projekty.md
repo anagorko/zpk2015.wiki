@@ -61,7 +61,9 @@
   (K. Dulna: menu, tabela z wynikami)
   (A. Rabińska: menu, tabela z wynikami)
 
-* Flappy Bird (A. Gwóźdź +) (M. Zwierz)
+* Flappy Bird 
+  (A. Gwóźdź +) 
+  (M. Zwierz: ekran początkowy, gra, ekran końcowy (bez zapisywania wyników))
 
 * Snake (K. Kokoszka) 
 
