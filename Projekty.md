@@ -38,9 +38,11 @@
 
     - j.w., ale bryły ze ścianami
 
-* Flashcard Application (K. Kowalczuk) (G. Bachurewicz, K. Rudzka) (K. Cieślukowska, A. Biłas)
+* Flashcard Application (K. Kowalczuk)  (K. Cieślukowska, A. Biłas)
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
+
+  (G. Bachurewicz, K. Rudzka: interfejs C++ builder, baza zapisywana w pliku)
 
 * 2048  (K. Małek) (A. Borkowski) 
 
@@ -60,7 +62,7 @@
     - [Lunar Lander](https://www.youtube.com/watch?v=IA00gtKia5s&spfreload=10)
 
 * Space Invaders 
-    - (flash)
+    (W. Jędruszczak, A. Wilanowska: specyfikacja - implementacja we flashu)
 
 * Asteroids (K. Prządka)
     - (flash)
