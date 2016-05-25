@@ -73,6 +73,7 @@
 
 * Asteroids (K. Prządka)
     - (flash)
+  (P. Sokołowski: wersja z bitmapami)
 
 * Sokoban (2)
     - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
