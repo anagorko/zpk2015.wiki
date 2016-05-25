@@ -14,11 +14,13 @@
   
     - [[https://www.youtube.com/watch?v=YJHAiUFs6IQ&spfreload=10]]
 
-* Fraktal Mandelbrota, IFS (Ł. Jabłoński) (P. Graska)
+* Fraktal Mandelbrota, IFS  (P. Graska)
 
     - [Mandelbrot fractal zoom](https://www.youtube.com/watch?v=G_GBwuYuOOs)
     - [Mandelbulb](https://www.youtube.com/watch?v=xO5fXGqeM5c)
     - [Iterated Function System](https://www.youtube.com/watch?v=53AOzJsGizA)
+
+  (Ł. Jabłoński: 25 V: projekt IFS; miniaturki + dane o fraktalach w plikach)
 
 * Wykresy funkcji 2D (W. Duszczyk) (P. Kramarski) (K. Orczykowska)
 
