@@ -42,9 +42,12 @@
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
-* 2048 (A. Rabińska) (K. Małek) (A. Borkowski) (K. Dulna)
+* 2048  (K. Małek) (A. Borkowski) 
 
     - [2048](https://gabrielecirulli.github.io/2048/)
+
+  (K. Dulna: menu, tabela z wynikami)
+  (A. Rabińska: menu, tabela z wynikami)
 
 * Flappy Bird (A. Gwóźdź +) (M. Zwierz)
 
