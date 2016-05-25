@@ -70,8 +70,8 @@
 * Sokoban (2)
     - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
 
-* Arkanoid (2) (K. Kluz)
-    - (flash)
+* Arkanoid (2) 
+  (K. Kluz: szybkość, minimum 2 plansze, minimum 2 rodzaje klocków)
 
 * Boulder Dash (2)
     - [c64 longplay](https://www.youtube.com/watch?v=FiEVfa1OK_o)
