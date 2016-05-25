@@ -6,7 +6,7 @@
     - [Symulator](http://www.bitstorm.org/gameoflife/)
     - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
 
-* Mrówka Langtona (M. Ożarek) (A. Krajewska, Ł. Dmitriew)
+* Mrówka Langtona (M. Ożarek) (A. Krajewska, Ł. Dmitriew) (E. Lasek)
 
     - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
 
