@@ -8,9 +8,11 @@
 
   (M. Gawrychowska, M. Zmuda-Trzebiatowska: inne zestawy reguł)
 
-* Mrówka Langtona (M. Ożarek) (A. Krajewska, Ł. Dmitriew) (E. Lasek)
+* Mrówka Langtona (M. Ożarek) (E. Lasek)
 
     - [[https://www.youtube.com/watch?v=nF7AGa7CV8s]]  
+
+  (A. Krajewska, Ł. Dmitriew: wariant z kolorami)
 
 * Symulator fizyki 2D
   
