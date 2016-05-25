@@ -44,7 +44,7 @@
 
     - [2048](https://gabrielecirulli.github.io/2048/)
 
-* Flappy Bird (A. Gwóźdź) (M. Zwierz)
+* Flappy Bird (A. Gwóźdź +) (M. Zwierz)
 
 * Snake (A. Erbel) (K. Kokoszka) (P. Osiejewska, I. Rębas)
 
