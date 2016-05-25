@@ -41,6 +41,8 @@
 
     - [Przykład](https://www.youtube.com/watch?v=DHPLn2fH2UI)
 
+  (W. Rybicka: miniaturki kilku brył)
+
 * Bryły w 3D z przesłanianiem (2)
 
     - j.w., ale bryły ze ścianami
