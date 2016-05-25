@@ -63,7 +63,7 @@
 * Sokoban (2)
     - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
 
-* Arkanoid (2) 
+* Arkanoid (2) (K. Kluz)
     - (flash)
 
 * Boulder Dash (2)
