@@ -27,11 +27,12 @@
 
   (Ł. Jabłoński: 25 V: projekt IFS; miniaturki + dane o fraktalach w plikach)
 
-* Wykresy funkcji 2D (P. Kramarski) (K. Orczykowska)
+* Wykresy funkcji 2D  (K. Orczykowska)
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
 
   (W. Duszczyk: strzelanie do celu z przeszkodą, jeden ekran)
+  (P. Kramarski: wg projektu umieszczonego na githubie)
 
 * Wykresy funkcji 3D (2)
  
