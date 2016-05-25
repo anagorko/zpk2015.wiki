@@ -54,12 +54,13 @@
 
   (G. Bachurewicz, K. Rudzka: interfejs C++ builder, baza zapisywana w pliku)
 
-* 2048  (K. Małek) (A. Borkowski) 
+* 2048  (A. Borkowski) 
 
     - [2048](https://gabrielecirulli.github.io/2048/)
 
   (K. Dulna: menu, tabela z wynikami)
   (A. Rabińska: menu, tabela z wynikami)
+  (K. Małek)
 
 * Flappy Bird 
   (A. Gwóźdź +) 
