@@ -1,6 +1,6 @@
 ## Tematy projektów
 
-* Game of Life (2) (M. Gawrychowska, M. Zmuda-Trzebiatowska)
+* Game of Life (2) (M. Gawrychowska, M. Zmuda-Trzebiatowska) (A. Pietrzyk, S. Lewandowski)
 
     - [Stephen Hawkings The Meaning of Life (John Conway's Game of Life segment)](https://www.youtube.com/watch?v=CgOcEZinQ2I)
     - [Symulator](http://www.bitstorm.org/gameoflife/)
