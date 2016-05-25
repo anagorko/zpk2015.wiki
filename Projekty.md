@@ -77,9 +77,10 @@
 * Space Invaders 
     (W. Jędruszczak, A. Wilanowska: specyfikacja - implementacja we flashu)
 
-* Asteroids (K. Prządka)
+* Asteroids
     - (flash)
   (P. Sokołowski: wersja z bitmapami)
+  (K. Prządka: omówiona detekcja kolizji bitmap)
 
 * Sokoban (2)
     - [Level 50](https://www.youtube.com/watch?v=TgWibgp2NwM)
