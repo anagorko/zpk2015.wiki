@@ -53,7 +53,10 @@
 
 * Flappy Bird (A. Gwóźdź +) (M. Zwierz)
 
-* Snake (A. Erbel) (K. Kokoszka) (P. Osiejewska, I. Rębas)
+* Snake (K. Kokoszka) 
+
+  (A. Erbel: klasa Segment, dane trzymane w wektorze vector<Segment>) 
+  (P. Osiejewska, I. Rębas: kolejka + jakieś utrudnienia dla gracza)
 
 * Uwaga zakręt (2)
     - [Achtung Die Kurve! ESL Night Cup Finals](https://www.youtube.com/watch?v=3klMMYqXTpA&spfreload=10)
