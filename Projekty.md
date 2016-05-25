@@ -31,7 +31,7 @@
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
 
-  (W. Duszczyk: strzelanie do celu z przeszkodą)
+  (W. Duszczyk: strzelanie do celu z przeszkodą, jeden ekran)
 
 * Wykresy funkcji 3D (2)
  
