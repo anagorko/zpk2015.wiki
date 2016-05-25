@@ -77,7 +77,8 @@
 * Lazarus (2)   
     - [Lazarus game](https://www.youtube.com/watch?v=XXHWNhzhGXc)
 
-* Tetris
+* Tetris (K. Ciulkin)
+
     - [AI block battle](http://theaigames.com/competitions/ai-block-battle)
 
 * Mario (D. Kondratiuk)
