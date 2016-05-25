@@ -48,11 +48,12 @@
 
     - j.w., ale bryły ze ścianami
 
-* Flashcard Application (K. Kowalczuk)  (K. Cieślukowska, A. Biłas)
+* Flashcard Application (K. Kowalczuk)  
 
     - np. [Mnemosyne](http://mnemosyne-proj.org/features), Super Memo
 
   (G. Bachurewicz, K. Rudzka: interfejs C++ builder, baza zapisywana w pliku)
+  (K. Cieślukowska, A. Biłas: fiszki w formie gry)
 
 * 2048  (A. Borkowski) 
 
