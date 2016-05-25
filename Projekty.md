@@ -1,10 +1,12 @@
 ## Tematy projektów
 
-* Game of Life (2) (M. Gawrychowska, M. Zmuda-Trzebiatowska) (A. Pietrzyk, S. Lewandowski)
+* Game of Life (2) (A. Pietrzyk, S. Lewandowski)
 
     - [Stephen Hawkings The Meaning of Life (John Conway's Game of Life segment)](https://www.youtube.com/watch?v=CgOcEZinQ2I)
     - [Symulator](http://www.bitstorm.org/gameoflife/)
     - [Inne zestawy reguł](http://robert.nowotniak.com/pl/artificial-intelligence/GameOfLife/)
+
+  (M. Gawrychowska, M. Zmuda-Trzebiatowska: inne zestawy reguł)
 
 * Mrówka Langtona (M. Ożarek) (A. Krajewska, Ł. Dmitriew) (E. Lasek)
 
@@ -90,4 +92,6 @@
 
 * Kostka Rubika 3x3 (K. Stelmach)
 
-* Graph war (Ł. Filipiuk, M. Naduk)
+* Graph war 
+
+  (Ł. Filipiuk, M. Naduk: +)
