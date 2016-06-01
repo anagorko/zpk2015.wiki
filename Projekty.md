@@ -27,12 +27,13 @@
 
   (Ł. Jabłoński: 25 V: projekt IFS; miniaturki + dane o fraktalach w plikach)
 
-* Wykresy funkcji 2D  (K. Orczykowska)
+* Wykresy funkcji 2D  
 
     - [Przykład](http://www.qtiplot.com/doc/manual-en/pics/direct-function-plot.png)
 
   (W. Duszczyk: strzelanie do celu z przeszkodą, jeden ekran)
   (P. Kramarski: wg projektu umieszczonego na githubie)
+  (K. Orczykowska: ONP)
 
 * Wykresy funkcji 3D (2)
  
@@ -95,7 +96,7 @@
 * Boulder Dash (2)
     - [c64 longplay](https://www.youtube.com/watch?v=FiEVfa1OK_o)
 
-* Lazarus (2)   
+* Lazarus (2) (M. Mąkosa)  
     - [Lazarus game](https://www.youtube.com/watch?v=XXHWNhzhGXc)
 
 * Tetris (K. Ciulkin)
