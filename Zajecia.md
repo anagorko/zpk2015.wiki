@@ -1,6 +1,14 @@
 ## Zajęcia
 
-### <a name="z8"></a> Dziewiąte zajęcia, 3 maja 2016
+### <a name="z11"></a> Jedenaste zajęcia, 17 maja 2016
+
+#### Projekt Piano Tiles
+
+### <a name="z10"></a> Dziesiąte zajęcia, 10 maja 2016
+
+#### Wybór tematów projektów
+
+### <a name="z9"></a> Dziewiąte zajęcia, 3 maja 2016
 
 #### Biblioteka Allegro - kolejka zdarzeń
 
