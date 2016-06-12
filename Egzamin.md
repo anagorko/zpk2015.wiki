@@ -1,6 +1,6 @@
 # Zakres materiału na egzamin
 
-Literatura: J. Grębosz, Symfonia C++
+Literatura: J. Grębosz, Symfonia C++ (podane poniżej numery dotyczą wydania z 1999 roku)
 
 ## C++
 
